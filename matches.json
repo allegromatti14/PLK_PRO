@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-03T06:58:23Z",
+    "updated_at": "2026-12-04T14:40:26Z",
     "count": 240
   },
   "matches": [
@@ -918,7 +918,7 @@
       "home": "Legia Warszawa",
       "away": "Enea Łaciate Astoria Bydgoszcz",
       "start": "2025-12-04T20:15:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 3",
       "status": "scheduled",
       "score": null,
       "winner": null
@@ -1259,10 +1259,13 @@
       "home": "Anwil Włocławek",
       "away": "WKS Śląsk Wrocław",
       "start": "2025-12-03T20:00:00+01:00",
-      "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "tv": "Polsat Sport 3",
+      "status": "played",
+      "score": {
+        "home": 95,
+        "away": 57
+      },
+      "winner": "Anwil Włocławek"
     },
     {
       "id": "13-231217:30-EnergaCzarniSł-PGEStartLublin",
