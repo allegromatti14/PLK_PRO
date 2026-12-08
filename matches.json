@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-07T19:03:13Z",
+    "updated_at": "2026-12-08T18:06:48Z",
     "count": 240
   },
   "matches": [
@@ -994,7 +994,7 @@
       "tv": "YouTube",
       "status": "played",
       "score": {
-        "home": 76,
+        "home": 78,
         "away": 74
       },
       "winner": "Energa Czarni Słupsk"
@@ -1006,9 +1006,12 @@
       "away": "MKS Dąbrowa Górnicza",
       "start": "2025-12-07T20:15:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 107,
+        "away": 83
+      },
+      "winner": "Anwil Włocławek"
     },
     {
       "id": "10-101219:00-LegiaWarszawa-EuvicGTKGliwic",
