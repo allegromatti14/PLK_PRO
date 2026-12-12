@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-11T23:16:20Z",
+    "updated_at": "2026-12-12T21:58:24Z",
     "count": 240
   },
   "matches": [
@@ -1048,9 +1048,12 @@
       "away": "WKS Śląsk Wrocław",
       "start": "2025-12-12T12:30:00+01:00",
       "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 75,
+        "away": 73
+      },
+      "winner": "Górnik Zamek Książ Wałbrzych"
     },
     {
       "id": "10-121215:00-KingSzczecin-DzikiWarszawa",
@@ -1059,9 +1062,12 @@
       "away": "Dziki Warszawa",
       "start": "2025-12-12T15:00:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 87,
+        "away": 77
+      },
+      "winner": "King Szczecin"
     },
     {
       "id": "10-121217:30-EneaŁaciateAst-AnwilWłocławek",
@@ -1070,9 +1076,12 @@
       "away": "Anwil Włocławek",
       "start": "2025-12-12T17:30:00+01:00",
       "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 80,
+        "away": 77
+      },
+      "winner": "Enea Łaciate Astoria Bydgoszcz"
     },
     {
       "id": "10-121219:45-EnergaTreflSop-PGEStartLublin",
@@ -1081,9 +1090,12 @@
       "away": "PGE Start Lublin",
       "start": "2025-12-12T19:45:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 91,
+        "away": 95
+      },
+      "winner": "PGE Start Lublin"
     },
     {
       "id": "10-131212:30-ZastalZielonaG-AMWArkaGdynia",
