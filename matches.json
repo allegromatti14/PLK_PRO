@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-12T21:58:24Z",
+    "updated_at": "2026-12-13T21:19:59Z",
     "count": 240
   },
   "matches": [
@@ -1104,9 +1104,12 @@
       "away": "AMW Arka Gdynia",
       "start": "2025-12-13T12:30:00+01:00",
       "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 97,
+        "away": 75
+      },
+      "winner": "Zastal Zielona Góra"
     },
     {
       "id": "10-131215:00-MKSDąbrowaGórn-TasomixRosiekS",
@@ -1115,9 +1118,12 @@
       "away": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "start": "2025-12-13T15:00:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 106,
+        "away": 75
+      },
+      "winner": "MKS Dąbrowa Górnicza"
     },
     {
       "id": "11-181218:00-TasomixRosiekS-EneaŁaciateAst",
