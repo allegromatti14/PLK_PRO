@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-13T21:19:59Z",
+    "updated_at": "2026-12-15T01:22:43Z",
     "count": 240
   },
   "matches": [
@@ -48,10 +48,10 @@
       "winner": "King Szczecin"
     },
     {
-      "id": "01-031017:30-EneaŁaciateAst-ZastalZielonaG",
+      "id": "01-031017:30-EneaŁaciateAst-ORLENZastalZie",
       "round": 1,
       "home": "Enea Łaciate Astoria Bydgoszcz",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-10-03T17:30:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "played",
@@ -118,9 +118,9 @@
       "winner": "Anwil Włocławek"
     },
     {
-      "id": "02-091018:00-ZastalZielonaG-LegiaWarszawa",
+      "id": "02-091018:00-ORLENZastalZie-LegiaWarszawa",
       "round": 2,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Legia Warszawa",
       "start": "2025-10-09T18:00:00+01:00",
       "tv": "Polsat Sport 2",
@@ -129,7 +129,7 @@
         "home": 104,
         "away": 87
       },
-      "winner": "Zastal Zielona Góra"
+      "winner": "ORLEN Zastal Zielona Góra"
     },
     {
       "id": "02-091020:15-EneaŁaciateAst-EuvicGTKGliwic",
@@ -258,10 +258,10 @@
       "winner": "Legia Warszawa"
     },
     {
-      "id": "03-171015:00-EuvicGTKGliwic-ZastalZielonaG",
+      "id": "03-171015:00-EuvicGTKGliwic-ORLENZastalZie",
       "round": 3,
       "home": "Euvic GTK Gliwice",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-10-17T15:00:00+01:00",
       "tv": "YouTube",
       "status": "played",
@@ -269,7 +269,7 @@
         "home": 76,
         "away": 84
       },
-      "winner": "Zastal Zielona Góra"
+      "winner": "ORLEN Zastal Zielona Góra"
     },
     {
       "id": "03-171017:30-PGEStartLublin-AMWArkaGdynia",
@@ -370,9 +370,9 @@
       "winner": "King Szczecin"
     },
     {
-      "id": "04-241017:30-ZastalZielonaG-AnwilWłocławek",
+      "id": "04-241017:30-ORLENZastalZie-AnwilWłocławek",
       "round": 4,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Anwil Włocławek",
       "start": "2025-10-24T17:30:00+01:00",
       "tv": "Polsat Sport 3",
@@ -381,7 +381,7 @@
         "home": 78,
         "away": 77
       },
-      "winner": "Zastal Zielona Góra"
+      "winner": "ORLEN Zastal Zielona Góra"
     },
     {
       "id": "04-241019:30-WKSŚląskWrocła-EneaŁaciateAst",
@@ -510,10 +510,10 @@
       "winner": "AMW Arka Gdynia"
     },
     {
-      "id": "05-311020:00-ArrivaLottoTwa-ZastalZielonaG",
+      "id": "05-311020:00-ArrivaLottoTwa-ORLENZastalZie",
       "round": 5,
       "home": "Arriva Lotto Twarde Pierniki Toruń",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-10-31T20:00:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "played",
@@ -650,10 +650,10 @@
       "winner": "Euvic GTK Gliwice"
     },
     {
-      "id": "06-081117:30-TasomixRosiekS-ZastalZielonaG",
+      "id": "06-081117:30-TasomixRosiekS-ORLENZastalZie",
       "round": 6,
       "home": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-11-08T17:30:00+01:00",
       "tv": "Polsat Sport 3",
       "status": "played",
@@ -661,7 +661,7 @@
         "home": 69,
         "away": 74
       },
-      "winner": "Zastal Zielona Góra"
+      "winner": "ORLEN Zastal Zielona Góra"
     },
     {
       "id": "06-081119:15-KingSzczecin-EnergaCzarniSł",
@@ -734,10 +734,10 @@
       "winner": "King Szczecin"
     },
     {
-      "id": "07-141119:30-WKSŚląskWrocła-ZastalZielonaG",
+      "id": "07-141119:30-WKSŚląskWrocła-ORLENZastalZie",
       "round": 7,
       "home": "WKS Śląsk Wrocław",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-11-14T19:30:00+01:00",
       "tv": "YouTube",
       "status": "played",
@@ -846,9 +846,9 @@
       "winner": "Anwil Włocławek"
     },
     {
-      "id": "08-221112:30-ZastalZielonaG-DzikiWarszawa",
+      "id": "08-221112:30-ORLENZastalZie-DzikiWarszawa",
       "round": 8,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Dziki Warszawa",
       "start": "2025-11-22T12:30:00+01:00",
       "tv": "Polsat Sport 1",
@@ -972,10 +972,10 @@
       "winner": "PGE Start Lublin"
     },
     {
-      "id": "09-061217:30-EnergaTreflSop-ZastalZielonaG",
+      "id": "09-061217:30-EnergaTreflSop-ORLENZastalZie",
       "round": 9,
       "home": "Energa Trefl Sopot",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-12-06T17:30:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "played",
@@ -1098,9 +1098,9 @@
       "winner": "PGE Start Lublin"
     },
     {
-      "id": "10-131212:30-ZastalZielonaG-AMWArkaGdynia",
+      "id": "10-131212:30-ORLENZastalZie-AMWArkaGdynia",
       "round": 10,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "AMW Arka Gdynia",
       "start": "2025-12-13T12:30:00+01:00",
       "tv": "Polsat Sport 2",
@@ -1109,7 +1109,7 @@
         "home": 97,
         "away": 75
       },
-      "winner": "Zastal Zielona Góra"
+      "winner": "ORLEN Zastal Zielona Góra"
     },
     {
       "id": "10-131215:00-MKSDąbrowaGórn-TasomixRosiekS",
@@ -1137,10 +1137,10 @@
       "winner": null
     },
     {
-      "id": "11-181220:15-PGEStartLublin-ZastalZielonaG",
+      "id": "11-181220:15-PGEStartLublin-ORLENZastalZie",
       "round": 11,
       "home": "PGE Start Lublin",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-12-18T20:15:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "scheduled",
@@ -1214,9 +1214,9 @@
       "winner": null
     },
     {
-      "id": "12-261212:30-ZastalZielonaG-KingSzczecin",
+      "id": "12-261212:30-ORLENZastalZie-KingSzczecin",
       "round": 12,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "King Szczecin",
       "start": "2025-12-26T12:30:00+01:00",
       "tv": "Polsat Sport 2",
@@ -1360,10 +1360,10 @@
       "winner": null
     },
     {
-      "id": "13-301217:30-GórnikZamekKsi-ZastalZielonaG",
+      "id": "13-301217:30-GórnikZamekKsi-ORLENZastalZie",
       "round": 13,
       "home": "Górnik Zamek Książ Wałbrzych",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-12-30T17:30:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "scheduled",
@@ -1437,17 +1437,6 @@
       "winner": null
     },
     {
-      "id": "14-020119:45-ZastalZielonaG-MKSDąbrowaGórn",
-      "round": 14,
-      "home": "Zastal Zielona Góra",
-      "away": "MKS Dąbrowa Górnicza",
-      "start": "2026-01-02T19:45:00+01:00",
-      "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
-    },
-    {
       "id": "14-030112:30-EnergaTreflSop-AnwilWłocławek",
       "round": 14,
       "home": "Energa Trefl Sopot",
@@ -1481,11 +1470,33 @@
       "winner": null
     },
     {
+      "id": "14-030119:45-ORLENZastalZie-MKSDąbrowaGórn",
+      "round": 14,
+      "home": "ORLEN Zastal Zielona Góra",
+      "away": "MKS Dąbrowa Górnicza",
+      "start": "2026-01-03T19:45:00+01:00",
+      "tv": "YouTube",
+      "status": "scheduled",
+      "score": null,
+      "winner": null
+    },
+    {
       "id": "15-070119:00-AnwilWłocławek-PGEStartLublin",
       "round": 15,
       "home": "Anwil Włocławek",
       "away": "PGE Start Lublin",
       "start": "2026-01-07T19:00:00+01:00",
+      "tv": "YouTube",
+      "status": "scheduled",
+      "score": null,
+      "winner": null
+    },
+    {
+      "id": "15-080118:00-EneaŁaciateAst-MKSDąbrowaGórn",
+      "round": 15,
+      "home": "Enea Łaciate Astoria Bydgoszcz",
+      "away": "MKS Dąbrowa Górnicza",
+      "start": "2026-01-08T18:00:00+01:00",
       "tv": "YouTube",
       "status": "scheduled",
       "score": null,
@@ -1547,21 +1558,10 @@
       "winner": null
     },
     {
-      "id": "15-100115:00-EnergaCzarniSł-ZastalZielonaG",
+      "id": "15-100117:30-EnergaCzarniSł-ORLENZastalZie",
       "round": 15,
       "home": "Energa Czarni Słupsk",
-      "away": "Zastal Zielona Góra",
-      "start": "2026-01-10T15:00:00+01:00",
-      "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
-    },
-    {
-      "id": "15-100117:30-EneaŁaciateAst-MKSDąbrowaGórn",
-      "round": 15,
-      "home": "Enea Łaciate Astoria Bydgoszcz",
-      "away": "MKS Dąbrowa Górnicza",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2026-01-10T17:30:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "scheduled",
@@ -1613,9 +1613,9 @@
       "winner": null
     },
     {
-      "id": "16-170112:30-ZastalZielonaG-WKSŚląskWrocła",
+      "id": "16-170112:30-ORLENZastalZie-WKSŚląskWrocła",
       "round": 16,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "WKS Śląsk Wrocław",
       "start": "2026-01-17T12:30:00+01:00",
       "tv": "Polsat Sport 2",
@@ -1734,9 +1734,9 @@
       "winner": null
     },
     {
-      "id": "17-250119:00-ZastalZielonaG-EnergaCzarniSł",
+      "id": "17-250119:00-ORLENZastalZie-EnergaCzarniSł",
       "round": 17,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Energa Czarni Słupsk",
       "start": "2026-01-25T19:00:00+01:00",
       "tv": "YouTube",
@@ -1767,10 +1767,10 @@
       "winner": null
     },
     {
-      "id": "18-300117:30-AnwilWłocławek-ZastalZielonaG",
+      "id": "18-300117:30-AnwilWłocławek-ORLENZastalZie",
       "round": 18,
       "home": "Anwil Włocławek",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2026-01-30T17:30:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "scheduled",
@@ -1855,10 +1855,10 @@
       "winner": null
     },
     {
-      "id": "19-060217:30-AMWArkaGdynia-ZastalZielonaG",
+      "id": "19-060217:30-AMWArkaGdynia-ORLENZastalZie",
       "round": 19,
       "home": "AMW Arka Gdynia",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2026-02-06T17:30:00+01:00",
       "tv": "Polsat Sport 2",
       "status": "scheduled",
@@ -1976,9 +1976,9 @@
       "winner": null
     },
     {
-      "id": "20-140215:00-ZastalZielonaG-EuvicGTKGliwic",
+      "id": "20-140215:00-ORLENZastalZie-EuvicGTKGliwic",
       "round": 20,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Euvic GTK Gliwice",
       "start": "2026-02-14T15:00:00+01:00",
       "tv": "YouTube",
@@ -2064,9 +2064,9 @@
       "winner": null
     },
     {
-      "id": "21-070300:00-ZastalZielonaG-GórnikZamekKsi",
+      "id": "21-070300:00-ORLENZastalZie-GórnikZamekKsi",
       "round": 21,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Górnik Zamek Książ Wałbrzych",
       "start": "2026-03-07T00:00:00+01:00",
       "tv": null,
@@ -2163,10 +2163,10 @@
       "winner": null
     },
     {
-      "id": "22-140300:00-MKSDąbrowaGórn-ZastalZielonaG",
+      "id": "22-140300:00-MKSDąbrowaGórn-ORLENZastalZie",
       "round": 22,
       "home": "MKS Dąbrowa Górnicza",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2026-03-14T00:00:00+01:00",
       "tv": null,
       "status": "scheduled",
@@ -2262,9 +2262,9 @@
       "winner": null
     },
     {
-      "id": "23-220300:00-ZastalZielonaG-EnergaTreflSop",
+      "id": "23-220300:00-ORLENZastalZie-EnergaTreflSop",
       "round": 23,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Energa Trefl Sopot",
       "start": "2026-03-22T00:00:00+01:00",
       "tv": null,
@@ -2284,9 +2284,9 @@
       "winner": null
     },
     {
-      "id": "24-260300:00-ZastalZielonaG-TasomixRosiekS",
+      "id": "24-260300:00-ORLENZastalZie-TasomixRosiekS",
       "round": 24,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "start": "2026-03-26T00:00:00+01:00",
       "tv": null,
@@ -2438,9 +2438,9 @@
       "winner": null
     },
     {
-      "id": "25-050400:00-ZastalZielonaG-EneaŁaciateAst",
+      "id": "25-050400:00-ORLENZastalZie-EneaŁaciateAst",
       "round": 25,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Enea Łaciate Astoria Bydgoszcz",
       "start": "2026-04-05T00:00:00+01:00",
       "tv": null,
@@ -2515,10 +2515,10 @@
       "winner": null
     },
     {
-      "id": "26-110400:00-LegiaWarszawa-ZastalZielonaG",
+      "id": "26-110400:00-LegiaWarszawa-ORLENZastalZie",
       "round": 26,
       "home": "Legia Warszawa",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2026-04-11T00:00:00+01:00",
       "tv": null,
       "status": "scheduled",
@@ -2537,10 +2537,10 @@
       "winner": null
     },
     {
-      "id": "27-160400:00-TasomixRosiekS-PGEStartLublin",
+      "id": "27-160400:00-EneaŁaciateAst-LegiaWarszawa",
       "round": 27,
-      "home": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-      "away": "PGE Start Lublin",
+      "home": "Enea Łaciate Astoria Bydgoszcz",
+      "away": "Legia Warszawa",
       "start": "2026-04-16T00:00:00+01:00",
       "tv": null,
       "status": "scheduled",
@@ -2548,11 +2548,11 @@
       "winner": null
     },
     {
-      "id": "27-170400:00-EneaŁaciateAst-LegiaWarszawa",
+      "id": "27-160400:00-TasomixRosiekS-PGEStartLublin",
       "round": 27,
-      "home": "Enea Łaciate Astoria Bydgoszcz",
-      "away": "Legia Warszawa",
-      "start": "2026-04-17T00:00:00+01:00",
+      "home": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+      "away": "PGE Start Lublin",
+      "start": "2026-04-16T00:00:00+01:00",
       "tv": null,
       "status": "scheduled",
       "score": null,
@@ -2592,10 +2592,10 @@
       "winner": null
     },
     {
-      "id": "27-180400:00-DzikiWarszawa-ZastalZielonaG",
+      "id": "27-180400:00-DzikiWarszawa-ORLENZastalZie",
       "round": 27,
       "home": "Dziki Warszawa",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2026-04-18T00:00:00+01:00",
       "tv": null,
       "status": "scheduled",
@@ -2625,6 +2625,17 @@
       "winner": null
     },
     {
+      "id": "28-230400:00-EneaŁaciateAst-AMWArkaGdynia",
+      "round": 28,
+      "home": "Enea Łaciate Astoria Bydgoszcz",
+      "away": "AMW Arka Gdynia",
+      "start": "2026-04-23T00:00:00+01:00",
+      "tv": null,
+      "status": "scheduled",
+      "score": null,
+      "winner": null
+    },
+    {
       "id": "28-230400:00-ArrivaLottoTwa-TasomixRosiekS",
       "round": 28,
       "home": "Arriva Lotto Twarde Pierniki Toruń",
@@ -2636,22 +2647,11 @@
       "winner": null
     },
     {
-      "id": "28-230400:00-ZastalZielonaG-PGEStartLublin",
+      "id": "28-230400:00-ORLENZastalZie-PGEStartLublin",
       "round": 28,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "PGE Start Lublin",
       "start": "2026-04-23T00:00:00+01:00",
-      "tv": null,
-      "status": "scheduled",
-      "score": null,
-      "winner": null
-    },
-    {
-      "id": "28-240400:00-EneaŁaciateAst-AMWArkaGdynia",
-      "round": 28,
-      "home": "Enea Łaciate Astoria Bydgoszcz",
-      "away": "AMW Arka Gdynia",
-      "start": "2026-04-24T00:00:00+01:00",
       "tv": null,
       "status": "scheduled",
       "score": null,
@@ -2779,9 +2779,9 @@
       "winner": null
     },
     {
-      "id": "29-020500:00-ZastalZielonaG-ArrivaLottoTwa",
+      "id": "29-020500:00-ORLENZastalZie-ArrivaLottoTwa",
       "round": 29,
-      "home": "Zastal Zielona Góra",
+      "home": "ORLEN Zastal Zielona Góra",
       "away": "Arriva Lotto Twarde Pierniki Toruń",
       "start": "2026-05-02T00:00:00+01:00",
       "tv": null,
@@ -2856,10 +2856,10 @@
       "winner": null
     },
     {
-      "id": "30-060519:00-KingSzczecin-ZastalZielonaG",
+      "id": "30-060519:00-KingSzczecin-ORLENZastalZie",
       "round": 30,
       "home": "King Szczecin",
-      "away": "Zastal Zielona Góra",
+      "away": "ORLEN Zastal Zielona Góra",
       "start": "2026-05-06T19:00:00+01:00",
       "tv": null,
       "status": "scheduled",
