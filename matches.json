@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-17T12:51:11Z",
+    "updated_at": "2026-12-18T12:30:33Z",
     "count": 240
   },
   "matches": [
@@ -1175,7 +1175,7 @@
       "home": "WKS Śląsk Wrocław",
       "away": "Energa Czarni Słupsk",
       "start": "2025-12-19T17:30:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 3",
       "status": "scheduled",
       "score": null,
       "winner": null
@@ -1197,7 +1197,7 @@
       "home": "Górnik Zamek Książ Wałbrzych",
       "away": "Energa Trefl Sopot",
       "start": "2025-12-20T17:30:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 3",
       "status": "scheduled",
       "score": null,
       "winner": null
@@ -1338,12 +1338,12 @@
       "winner": null
     },
     {
-      "id": "13-231219:00-AMWArkaGdynia-EneaŁaciateAst",
+      "id": "13-231220:00-AMWArkaGdynia-EneaŁaciateAst",
       "round": 13,
       "home": "AMW Arka Gdynia",
       "away": "Enea Łaciate Astoria Bydgoszcz",
-      "start": "2025-12-23T19:00:00+01:00",
-      "tv": "YouTube",
+      "start": "2025-12-23T20:00:00+01:00",
+      "tv": "Polsat Sport 2",
       "status": "scheduled",
       "score": null,
       "winner": null
@@ -1371,23 +1371,23 @@
       "winner": null
     },
     {
-      "id": "13-301218:00-MKSDąbrowaGórn-KingSzczecin",
-      "round": 13,
-      "home": "MKS Dąbrowa Górnicza",
-      "away": "King Szczecin",
-      "start": "2025-12-30T18:00:00+01:00",
-      "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
-    },
-    {
       "id": "13-301219:00-DzikiWarszawa-EuvicGTKGliwic",
       "round": 13,
       "home": "Dziki Warszawa",
       "away": "Euvic GTK Gliwice",
       "start": "2025-12-30T19:00:00+01:00",
       "tv": "YouTube",
+      "status": "scheduled",
+      "score": null,
+      "winner": null
+    },
+    {
+      "id": "13-301220:00-MKSDąbrowaGórn-KingSzczecin",
+      "round": 13,
+      "home": "MKS Dąbrowa Górnicza",
+      "away": "King Szczecin",
+      "start": "2025-12-30T20:00:00+01:00",
+      "tv": "Polsat Sport 2",
       "status": "scheduled",
       "score": null,
       "winner": null
