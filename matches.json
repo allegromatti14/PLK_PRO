@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-18T12:30:33Z",
+    "updated_at": "2026-12-19T11:53:24Z",
     "count": 240
   },
   "matches": [
@@ -1132,9 +1132,12 @@
       "away": "Enea Łaciate Astoria Bydgoszcz",
       "start": "2025-12-18T18:00:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 86,
+        "away": 79
+      },
+      "winner": "Tasomix Rosiek Stal Ostrów Wielkopolski"
     },
     {
       "id": "11-181220:15-PGEStartLublin-ORLENZastalZie",
@@ -1143,9 +1146,12 @@
       "away": "ORLEN Zastal Zielona Góra",
       "start": "2025-12-18T20:15:00+01:00",
       "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 89,
+        "away": 93
+      },
+      "winner": "ORLEN Zastal Zielona Góra"
     },
     {
       "id": "11-191212:30-AMWArkaGdynia-KingSzczecin",
@@ -1154,9 +1160,12 @@
       "away": "King Szczecin",
       "start": "2025-12-19T12:30:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 32,
+        "away": 14
+      },
+      "winner": "AMW Arka Gdynia"
     },
     {
       "id": "11-191215:00-LegiaWarszawa-ArrivaLottoTwa",
