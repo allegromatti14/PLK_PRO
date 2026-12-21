@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-20T11:59:08Z",
+    "updated_at": "2026-12-21T14:56:36Z",
     "count": 240
   },
   "matches": [
@@ -1204,10 +1204,10 @@
       "tv": "Polsat Sport 2",
       "status": "played",
       "score": {
-        "home": 8,
-        "away": 9
+        "home": 110,
+        "away": 104
       },
-      "winner": "MKS Dąbrowa Górnicza"
+      "winner": "Dziki Warszawa"
     },
     {
       "id": "11-201217:30-GórnikZamekKsi-EnergaTreflSop",
@@ -1216,9 +1216,12 @@
       "away": "Energa Trefl Sopot",
       "start": "2025-12-20T17:30:00+01:00",
       "tv": "Polsat Sport 3",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 84,
+        "away": 87
+      },
+      "winner": "Energa Trefl Sopot"
     },
     {
       "id": "11-211218:00-EuvicGTKGliwic-AnwilWłocławek",
