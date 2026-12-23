@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-22T13:52:05Z",
+    "updated_at": "2026-12-23T13:35:08Z",
     "count": 240
   },
   "matches": [
@@ -1243,7 +1243,7 @@
       "home": "ORLEN Zastal Zielona Góra",
       "away": "King Szczecin",
       "start": "2025-12-26T12:30:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 1",
       "status": "scheduled",
       "score": null,
       "winner": null
@@ -1287,7 +1287,7 @@
       "home": "AMW Arka Gdynia",
       "away": "MKS Dąbrowa Górnicza",
       "start": "2025-12-27T12:30:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 1",
       "status": "scheduled",
       "score": null,
       "winner": null
@@ -1576,7 +1576,7 @@
       "home": "Legia Warszawa",
       "away": "Górnik Zamek Książ Wałbrzych",
       "start": "2026-01-10T12:30:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 1",
       "status": "scheduled",
       "score": null,
       "winner": null
