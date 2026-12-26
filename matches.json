@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-25T13:32:47Z",
+    "updated_at": "2026-12-26T12:51:00Z",
     "count": 240
   },
   "matches": [
@@ -1244,9 +1244,12 @@
       "away": "King Szczecin",
       "start": "2025-12-26T12:30:00+01:00",
       "tv": "Polsat Sport 1",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 57,
+        "away": 43
+      },
+      "winner": "ORLEN Zastal Zielona Góra"
     },
     {
       "id": "12-261215:00-EnergaCzarniSł-EnergaTreflSop",
