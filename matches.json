@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-26T12:51:00Z",
+    "updated_at": "2026-12-27T13:00:47Z",
     "count": 240
   },
   "matches": [
@@ -1246,8 +1246,8 @@
       "tv": "Polsat Sport 1",
       "status": "played",
       "score": {
-        "home": 57,
-        "away": 43
+        "home": 111,
+        "away": 81
       },
       "winner": "ORLEN Zastal Zielona Góra"
     },
@@ -1258,9 +1258,12 @@
       "away": "Energa Trefl Sopot",
       "start": "2025-12-26T15:00:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 88,
+        "away": 94
+      },
+      "winner": "Energa Trefl Sopot"
     },
     {
       "id": "12-261217:30-ArrivaLottoTwa-AnwilWłocławek",
@@ -1269,9 +1272,12 @@
       "away": "Anwil Włocławek",
       "start": "2025-12-26T17:30:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 85,
+        "away": 72
+      },
+      "winner": "Arriva Lotto Twarde Pierniki Toruń"
     },
     {
       "id": "12-261220:00-WKSŚląskWrocła-LegiaWarszawa",
@@ -1280,9 +1286,12 @@
       "away": "Legia Warszawa",
       "start": "2025-12-26T20:00:00+01:00",
       "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 75,
+        "away": 72
+      },
+      "winner": "WKS Śląsk Wrocław"
     },
     {
       "id": "12-271212:30-AMWArkaGdynia-MKSDąbrowaGórn",
@@ -1291,9 +1300,12 @@
       "away": "MKS Dąbrowa Górnicza",
       "start": "2025-12-27T12:30:00+01:00",
       "tv": "Polsat Sport 1",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 61,
+        "away": 65
+      },
+      "winner": "MKS Dąbrowa Górnicza"
     },
     {
       "id": "12-271215:00-TasomixRosiekS-EuvicGTKGliwic",
