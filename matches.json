@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-27T13:00:47Z",
+    "updated_at": "2026-12-28T16:21:23Z",
     "count": 240
   },
   "matches": [
@@ -1302,8 +1302,8 @@
       "tv": "Polsat Sport 1",
       "status": "played",
       "score": {
-        "home": 61,
-        "away": 65
+        "home": 83,
+        "away": 89
       },
       "winner": "MKS Dąbrowa Górnicza"
     },
@@ -1314,9 +1314,12 @@
       "away": "Euvic GTK Gliwice",
       "start": "2025-12-27T15:00:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 85,
+        "away": 73
+      },
+      "winner": "Tasomix Rosiek Stal Ostrów Wielkopolski"
     },
     {
       "id": "12-271217:30-PGEStartLublin-GórnikZamekKsi",
@@ -1325,9 +1328,12 @@
       "away": "Górnik Zamek Książ Wałbrzych",
       "start": "2025-12-27T17:30:00+01:00",
       "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 112,
+        "away": 103
+      },
+      "winner": "PGE Start Lublin"
     },
     {
       "id": "12-271220:00-EneaŁaciateAst-DzikiWarszawa",
@@ -1336,9 +1342,12 @@
       "away": "Dziki Warszawa",
       "start": "2025-12-27T20:00:00+01:00",
       "tv": "YouTube",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
+      "status": "played",
+      "score": {
+        "home": 76,
+        "away": 88
+      },
+      "winner": "Dziki Warszawa"
     },
     {
       "id": "13-031220:00-AnwilWłocławek-WKSŚląskWrocła",
@@ -1490,7 +1499,7 @@
       "home": "Energa Trefl Sopot",
       "away": "Anwil Włocławek",
       "start": "2026-01-03T12:30:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 1",
       "status": "scheduled",
       "score": null,
       "winner": null
@@ -1666,7 +1675,7 @@
       "home": "ORLEN Zastal Zielona Góra",
       "away": "WKS Śląsk Wrocław",
       "start": "2026-01-17T12:30:00+01:00",
-      "tv": "Polsat Sport 2",
+      "tv": "Polsat Sport 1",
       "status": "scheduled",
       "score": null,
       "winner": null
