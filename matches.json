@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://plk.pl/terminarz",
-    "updated_at": "2026-12-28T16:21:23Z",
+    "updated_at": "2026-12-29T14:53:44Z",
     "count": 240
   },
   "matches": [
@@ -1890,6 +1890,17 @@
       "winner": null
     },
     {
+      "id": "19-050218:00-AMWArkaGdynia-ORLENZastalZie",
+      "round": 19,
+      "home": "AMW Arka Gdynia",
+      "away": "ORLEN Zastal Zielona Góra",
+      "start": "2026-02-05T18:00:00+01:00",
+      "tv": "Polsat Sport 2",
+      "status": "scheduled",
+      "score": null,
+      "winner": null
+    },
+    {
       "id": "19-060212:30-KingSzczecin-ArrivaLottoTwa",
       "round": 19,
       "home": "King Szczecin",
@@ -1912,23 +1923,12 @@
       "winner": null
     },
     {
-      "id": "19-060217:30-AMWArkaGdynia-ORLENZastalZie",
-      "round": 19,
-      "home": "AMW Arka Gdynia",
-      "away": "ORLEN Zastal Zielona Góra",
-      "start": "2026-02-06T17:30:00+01:00",
-      "tv": "Polsat Sport 2",
-      "status": "scheduled",
-      "score": null,
-      "winner": null
-    },
-    {
-      "id": "19-060219:45-EnergaTreflSop-GórnikZamekKsi",
+      "id": "19-060217:30-EnergaTreflSop-GórnikZamekKsi",
       "round": 19,
       "home": "Energa Trefl Sopot",
       "away": "Górnik Zamek Książ Wałbrzych",
-      "start": "2026-02-06T19:45:00+01:00",
-      "tv": "YouTube",
+      "start": "2026-02-06T17:30:00+01:00",
+      "tv": "Polsat Sport 2",
       "status": "scheduled",
       "score": null,
       "winner": null
